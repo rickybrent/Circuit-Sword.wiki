@@ -1,1 +1,1 @@
-Moved: [https://github.com/kiteretro/Circuit-Sword/wiki/Original-Case-Mod-Guide](https://github.com/kiteretro/Circuit-Sword/wiki/Original-Case-Mod-Guide)
+Moved: [Original-Case-Mod-Guide](Original-Case-Mod-Guide)

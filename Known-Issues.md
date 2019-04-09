@@ -11,12 +11,12 @@ This page will detail any known issues and potential ways to avoid or solve them
 ## Issue 2 - The volume with button combo is very slow to update
 **Cause:** The very first software image had a second delay between each check (at best case!). This ONLY affect the release v1.0.0 so if you used a release later than this, you don't need to update.
 
-**Solution 1:** Update the software with [these simple steps](https://github.com/kiteretro/Circuit-Sword/wiki/Updating-the-Software-(running-on-Pi)).
+**Solution 1:** Update the software with [these simple steps](Updating-the-Software-(running-on-Pi)).
 
 ## Issue 3 - When in the 'raspi-setup' menu, the buttons are mapped wrong
 **Cause:** Mapped by default the wrong way round
 
-**Workaround 1:** Follow [these steps](https://github.com/kiteretro/Circuit-Sword/wiki/Updating-the-Software-(running-on-Pi)#enable-ssh) in order to use the menu. In summary: press UP/DOWN to pick an item, then press RIGHT to change the selector to "OK" and then press "B" to select it! (Usually A is select, but in this menu only it is now "B"). Same applies to when enabling settings (e.g. SSH); press left/right to select option and "B" to select it.
+**Workaround 1:** Follow [these steps](Updating-the-Software-(running-on-Pi)#enable-ssh) in order to use the menu. In summary: press UP/DOWN to pick an item, then press RIGHT to change the selector to "OK" and then press "B" to select it! (Usually A is select, but in this menu only it is now "B"). Same applies to when enabling settings (e.g. SSH); press left/right to select option and "B" to select it.
 
 ## Issue 4 - WiFi doesn't work
 **Cause:** Most likely the back board is contacting the wifi chip and shorting something
@@ -57,7 +57,7 @@ If it still doesn't work and volume is still stuck on 100% or bounces all over t
 ## Issue 8 - Joystick 2 does not work!
 **Cause:** Thanks to a typo, it wasn't enabled properly..
 
-**Solution 1:** Update the Arduino code using any of the methods [here](https://github.com/kiteretro/Circuit-Sword/wiki/Updating-Arduino-(button-controller)-Firmware)
+**Solution 1:** Update the Arduino code using any of the methods [here](Updating-Arduino-(button-controller)-Firmware)
 
 ## Issue 9 - Some LCD colours are a bit weird
 **Cause:** Solder balls appear to get stuck at the back of the LCD connector, at the top of the plastic. During manufacture these can melt causing two pins to join together that shouldn't. These are typically hard to see with eyes alone, a high detail photo is needed on the BACK of the LCD connector on the board, at an approx 45 degree angle with plenty of light. Customer found issue [here](https://sudomod.com/forum/viewtopic.php?f=51&t=6122#p62848)
